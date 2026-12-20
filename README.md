@@ -23,9 +23,13 @@ QGIS 3.44.15, GDAL 3.13.3, NumPy 2.4.6, scikit-learn, PyTorch 2.11.0, Ultralytic
 ## Observações
 
 - Os scripts estão na forma em que foram executados. Os caminhos absolutos (`C:/Users/Arthur/Desktop/Mestrado/...`) seguem a estrutura de pastas do autor. Para reexecutar, substitua esse prefixo pela pasta local equivalente.
-- Os dados (ortofoto, MDS, MDT, inventário) e os pesos dos modelos treinados não estão neste repositório por causa do tamanho. [PREENCHER: DOI do Zenodo com dados e pesos]
+- Os dados (ortofoto, MDS, MDT, inventário) e os pesos dos modelos treinados não estão neste repositório por causa do tamanho.
 - O modelo SAM ViT-B (`sam_vit_b.pth`) e os pesos-base do YOLO11 são distribuídos pelos respectivos autores (Meta AI e Ultralytics).
 - O Rockyfor3D é software de terceiros (Nature Analytics) e não está incluído.
+
+## Citação
+
+DOI: https://doi.org/10.5281/zenodo.25464979
 
 ## Licença
 
