@@ -1,0 +1,5 @@
+path: C:/Users/Arthur/Desktop/Mestrado/01_GIS/09_raster/MDT/BLOCOS/yolo/dataset5/
+train: images/train
+val: images/val
+names:
+  0: bloco
